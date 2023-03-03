@@ -1,0 +1,53 @@
+{
+  "modular_wall_filter": {
+    "rules": [
+      {
+        "target": "type",
+        "parameter": "Type Comments",
+        "operator": "contains",
+        "value": "modular"
+      }
+    ]
+  },
+  "parameter_map": {
+    "panel_type": "Type Mark",
+    "fire_rating": "Fire Rating",
+    "acoustic_performance": "Acoustic Rating",
+    "finish_type": "Finish",
+    "company_metadata": "Company Metadata"
+  },
+  "group_by": [
+    "panel_type",
+    "finish_type",
+    "fire_rating"
+  ],
+  "panel_hardware_rules": {
+    "module_length_ft": 4.0,
+    "connectors_per_joint": 2.0,
+    "joint_accessory_rule": "per_connector",
+    "joint_accessories_per": 1.0
+  },
+  "export": {
+    "mode": "both"
+  },
+  "excel": {
+    "output_dir": "${DOCUMENTS}/WallPanelBOM",
+    "file_name": "WallPanel_BOM_${DATETIME}.xlsx",
+    "sheet_itemized": "BOM_Itemized",
+    "sheet_grouped": "BOM_Grouped",
+    "color_rules": {
+      "type-a|paint|1hr": "FFFFE699",
+      "type-b|laminate|2hr": "FFCCE5FF"
+    },
+    "template": {
+      "enabled": false,
+      "path": "excel_templates/procurement_template.xlsx",
+      "sheet_mappings": {
+        "itemized": "BOM_Itemized",
+        "grouped": "BOM_Grouped"
+      }
+    }
+  }
+}
+
+
