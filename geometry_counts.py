@@ -99,3 +99,4 @@ def estimate_panel_and_hardware_counts(wall, config, net_area_ft2, doc):
 
 
 
+
